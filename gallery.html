@@ -1,0 +1,946 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Mira's Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+</head>
+
+<body class="gallery-page">
+
+<!-- NAVIGATION -->
+
+<header class="gallery-header">
+
+    <a href="index.html" class="gallery-logo">MIRA.</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="education.html">Education</a>
+        <a href="experience.html">Experience</a>
+        <a href="family.html">Family</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="gallery-hero">
+
+    <div class="gallery-hero-frame"></div>
+
+    <span class="gallery-label">
+        A COLLECTION OF LITTLE MOMENTS
+    </span>
+
+    <h1>The Book<br>of Memories</h1>
+
+    <div class="gallery-decoration">
+        ───── ✦ ─────
+    </div>
+
+    <p>
+        Every picture tells a story,
+        and every memory has a place in my heart.
+    </p>
+
+    <a href="#gallery-album" class="gallery-button">
+        TURN THE FIRST PAGE ↗
+    </a>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="gallery-intro">
+
+    <span class="gallery-label">
+        A LITTLE PIECE OF MY LIFE
+    </span>
+
+    <h2>Moments Worth Remembering</h2>
+
+    <p>
+        Every picture tells a story. This gallery contains
+        some of my favourite memories from different stages
+        of my life, including school, university, family,
+        friends and personal activities.
+    </p>
+
+    <p>
+        These moments remind me of the people I have met
+        and the experiences I have enjoyed along the way.
+    </p>
+
+    <div class="gallery-decoration">
+        ✦ ♡ ✦
+    </div>
+
+</section>
+
+
+<!-- =================================
+     INTERACTIVE FLIP BOOK
+     HTML AND CSS ONLY
+================================== -->
+
+<section class="gallery-album-section" id="gallery-album">
+
+    <div class="gallery-section-heading">
+
+        <span class="gallery-label">
+            THE MEMORY COLLECTION
+        </span>
+
+        <h2>My Personal Photo Album</h2>
+
+        <p>
+            Open the book and explore every chapter
+            of my little journey.
+        </p>
+
+    </div>
+
+
+    <div class="gallery-flipbook">
+
+        <!-- PAGE CONTROLS -->
+
+        <input type="radio" name="gallery-book"
+            id="gb-cover" class="gallery-radio" checked>
+
+        <input type="radio" name="gallery-book"
+            id="gb-page1" class="gallery-radio">
+
+        <input type="radio" name="gallery-book"
+            id="gb-page2" class="gallery-radio">
+
+        <input type="radio" name="gallery-book"
+            id="gb-page3" class="gallery-radio">
+
+        <input type="radio" name="gallery-book"
+            id="gb-page4" class="gallery-radio">
+
+        <input type="radio" name="gallery-book"
+            id="gb-page5" class="gallery-radio">
+
+        <input type="radio" name="gallery-book"
+            id="gb-page6" class="gallery-radio">
+
+        <input type="radio" name="gallery-book"
+            id="gb-page7" class="gallery-radio">
+
+        <input type="radio" name="gallery-book"
+            id="gb-page8" class="gallery-radio">
+
+
+        <!-- BOOK COVER -->
+
+        <div class="gallery-cover">
+
+            <label for="gb-page1" class="gallery-cover-inner">
+
+                <span class="gallery-cover-star">✦</span>
+
+                <span class="gallery-cover-small">
+                    THE PERSONAL COLLECTION
+                </span>
+
+                <span class="gallery-cover-title">
+                    The Book<br>of Memories
+                </span>
+
+                <span class="gallery-cover-heart">♡</span>
+
+                <span class="gallery-cover-author">
+                    By Mira
+                </span>
+
+                <span class="gallery-cover-description">
+                    Little moments, beautiful stories.
+                </span>
+
+                <span class="gallery-cover-open">
+                    OPEN MY GALLERY ↗
+                </span>
+
+                <span class="gallery-cover-star">✦</span>
+
+            </label>
+
+        </div>
+
+
+        <!-- TABLE OF CONTENTS -->
+
+        <div class="gallery-chapters">
+
+            <span class="gallery-label">
+                CHOOSE YOUR CHAPTER
+            </span>
+
+            <div class="gallery-chapter-links">
+
+                <label for="gb-page1">01 Portraits</label>
+                <label for="gb-page2">02 School</label>
+                <label for="gb-page3">03 UiTM</label>
+                <label for="gb-page4">04 Friends</label>
+                <label for="gb-page5">05 Activities</label>
+                <label for="gb-page6">06 Family</label>
+                <label for="gb-page7">07 Hobbies</label>
+                <label for="gb-page8">08 Memories</label>
+
+            </div>
+
+        </div>
+
+
+        <!-- OPEN BOOK -->
+
+        <div class="gallery-book-stage">
+
+
+            <!-- =================================
+                 CHAPTER 1 - PORTRAITS
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread1">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 01 · MYSELF
+                    </span>
+
+                    <h2>My Portraits</h2>
+
+                    <p>A few pictures of myself.</p>
+
+                    <figure class="gallery-polaroid gallery-main-portrait">
+
+                        <img src="images/portrait1.jpg"
+                            alt="My Portrait 1">
+
+                        <figcaption>
+                            <h3>Just Me</h3>
+                            <p>A simple picture of myself.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">01</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right">
+
+                    <div class="gallery-photo-pair gallery-portrait-pair">
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/portrait2.jpg"
+                                alt="My Portrait 2">
+
+                            <figcaption>
+                                <h3>Favourite Look</h3>
+                                <p>A moment captured in my own style.</p>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/portrait3.jpg"
+                                alt="My Portrait 3">
+
+                            <figcaption>
+                                <h3>Little Moments</h3>
+                                <p>Keeping memories through pictures.</p>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <blockquote>
+                        “Every moment is a little part of my story.”
+                    </blockquote>
+
+                    <span class="gallery-page-number">02</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================
+                 CHAPTER 2 - SCHOOL
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread2">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 02 · SCHOOL LIFE
+                    </span>
+
+                    <h2>School Memories</h2>
+
+                    <p>
+                        Memories from my years at SMK Dang Anum.
+                    </p>
+
+                    <figure class="gallery-polaroid gallery-main-photo">
+
+                        <img src="images/school1.jpg"
+                            alt="School Memory 1">
+
+                        <figcaption>
+                            <h3>School Days</h3>
+                            <p>Memories during my secondary school years.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">03</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right">
+
+                    <div class="gallery-photo-pair">
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/school2.jpg"
+                                alt="School Memory 2">
+
+                            <figcaption>
+                                <h3>School Friends</h3>
+                                <p>Moments shared with my school friends.</p>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/school3.jpg"
+                                alt="School Memory 3">
+
+                            <figcaption>
+                                <h3>Memorable Moments</h3>
+                                <p>Some unforgettable school experiences.</p>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <blockquote>
+                        “Some memories never grow old.”
+                    </blockquote>
+
+                    <span class="gallery-page-number">04</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================
+                 CHAPTER 3 - UITM
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread3">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 03 · UNIVERSITY LIFE
+                    </span>
+
+                    <h2>UiTM Memories</h2>
+
+                    <p>
+                        My journey as a Diploma in
+                        Information Management student.
+                    </p>
+
+                    <figure class="gallery-polaroid gallery-main-photo">
+
+                        <img src="images/uitm1.jpg"
+                            alt="UiTM Memory 1">
+
+                        <figcaption>
+                            <h3>Campus Life</h3>
+                            <p>Everyday moments at UiTM Segamat.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">05</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right">
+
+                    <div class="gallery-photo-pair">
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/uitm2.jpg"
+                                alt="UiTM Memory 2">
+
+                            <figcaption>
+                                <h3>University Friends</h3>
+                                <p>Memories with my university friends.</p>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/uitm3.jpg"
+                                alt="UiTM Memory 3">
+
+                            <figcaption>
+                                <h3>Student Activities</h3>
+                                <p>Experiences throughout my university life.</p>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <blockquote>
+                        “A new chapter, a thousand memories.”
+                    </blockquote>
+
+                    <span class="gallery-page-number">06</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================
+                 CHAPTER 4 - FRIENDS
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread4">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 04 · FRIENDSHIP
+                    </span>
+
+                    <h2>My Friends</h2>
+
+                    <p>Good people make good memories.</p>
+
+                    <figure class="gallery-polaroid gallery-main-photo">
+
+                        <img src="images/friends1.jpg"
+                            alt="Friends Picture 1">
+
+                        <figcaption>
+                            <h3>Good Company</h3>
+                            <p>Spending time with people I enjoy being around.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">07</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right">
+
+                    <div class="gallery-photo-pair">
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/friends2.jpg"
+                                alt="Friends Picture 2">
+
+                            <figcaption>
+                                <h3>Fun Together</h3>
+                                <p>Laughing and enjoying little moments.</p>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/friends3.jpg"
+                                alt="Friends Picture 3">
+
+                            <figcaption>
+                                <h3>Friendship Memories</h3>
+                                <p>Pictures that remind me of good times.</p>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <blockquote>
+                        “Life is better with good company.”
+                    </blockquote>
+
+                    <span class="gallery-page-number">08</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================
+                 CHAPTER 5 - ACTIVITIES
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread5">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 05 · EXPERIENCES
+                    </span>
+
+                    <h2>Activities & Events</h2>
+
+                    <p>
+                        Different activities and experiences I have joined.
+                    </p>
+
+                    <figure class="gallery-polaroid gallery-main-photo">
+
+                        <img src="images/activity1.jpg"
+                            alt="Activity 1">
+
+                        <figcaption>
+                            <h3>Fun Run</h3>
+                            <p>Enjoying an active and exciting experience.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">09</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right">
+
+                    <div class="gallery-photo-pair">
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/activity2.jpg"
+                                alt="Activity 2">
+
+                            <figcaption>
+                                <h3>University Programme</h3>
+                                <p>Taking part in university activities.</p>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/activity3.jpg"
+                                alt="Activity 3">
+
+                            <figcaption>
+                                <h3>Special Events</h3>
+                                <p>Capturing moments from different events.</p>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <blockquote>
+                        “Every experience adds something to my story.”
+                    </blockquote>
+
+                    <span class="gallery-page-number">10</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================
+                 CHAPTER 6 - FAMILY
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread6">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 06 · MY HOME
+                    </span>
+
+                    <h2>Family Moments</h2>
+
+                    <p>
+                        My favourite people and the memories we share.
+                    </p>
+
+                    <figure class="gallery-polaroid gallery-main-photo">
+
+                        <img src="images/gallery-family1.jpg"
+                            alt="Family Memory 1">
+
+                        <figcaption>
+                            <h3>Family Time</h3>
+                            <p>Spending quality time together.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">11</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right">
+
+                    <div class="gallery-photo-pair">
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/gallery-family2.jpg"
+                                alt="Family Memory 2">
+
+                            <figcaption>
+                                <h3>Family Outing</h3>
+                                <p>Enjoying a day out with my family.</p>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/gallery-family3.jpg"
+                                alt="Family Memory 3">
+
+                            <figcaption>
+                                <h3>Special Memories</h3>
+                                <p>Moments I will always treasure.</p>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <blockquote>
+                        “Home is wherever my family is.”
+                    </blockquote>
+
+                    <span class="gallery-page-number">12</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================
+                 CHAPTER 7 - HOBBIES
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread7">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 07 · MY INTERESTS
+                    </span>
+
+                    <h2>Things I Enjoy</h2>
+
+                    <p>
+                        Little things that make my free time enjoyable.
+                    </p>
+
+                    <figure class="gallery-polaroid gallery-main-photo">
+
+                        <img src="images/hobby1.jpg"
+                            alt="Music Hobby">
+
+                        <figcaption>
+                            <h3>Listening to Music</h3>
+                            <p>Enjoying different music genres in my free time.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">13</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right">
+
+                    <div class="gallery-photo-pair">
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/hobby2.jpg"
+                                alt="Movie Hobby">
+
+                            <figcaption>
+                                <h3>Watching Movies</h3>
+                                <p>Relaxing with romance, horror and thriller movies.</p>
+                            </figcaption>
+
+                        </figure>
+
+                        <figure class="gallery-polaroid">
+
+                            <img src="images/hobby3.jpg"
+                                alt="Relaxing Hobby">
+
+                            <figcaption>
+                                <h3>Healing & Relaxing</h3>
+                                <p>Taking time to unwind and enjoy different places.</p>
+                            </figcaption>
+
+                        </figure>
+
+                    </div>
+
+                    <blockquote>
+                        “Happiness lives in the little things.”
+                    </blockquote>
+
+                    <span class="gallery-page-number">14</span>
+
+                </div>
+
+            </article>
+
+
+            <!-- =================================
+                 CHAPTER 8 - FEATURED MEMORY
+            ================================== -->
+
+            <article class="gallery-spread gallery-spread8">
+
+                <div class="gallery-paper gallery-left">
+
+                    <span class="gallery-label">
+                        CHAPTER 08 · A SPECIAL MEMORY
+                    </span>
+
+                    <h2>Every Picture Has a Story</h2>
+
+                    <figure class="gallery-polaroid gallery-main-photo">
+
+                        <img src="images/featured.jpg"
+                            alt="My Favourite Memory">
+
+                        <figcaption>
+                            <h3>A Memory to Treasure</h3>
+                            <p>Something special to remember.</p>
+                        </figcaption>
+
+                    </figure>
+
+                    <span class="gallery-page-number">15</span>
+
+                </div>
+
+
+                <div class="gallery-paper gallery-right gallery-last-page">
+
+                    <span class="gallery-end-star">✦</span>
+
+                    <span class="gallery-label">
+                        THE END OF THIS CHAPTER
+                    </span>
+
+                    <h2>Until the Next Memory</h2>
+
+                    <p>
+                        Some memories may seem simple,
+                        but they become special when
+                        we look back at them.
+                    </p>
+
+                    <p>
+                        I hope to create more meaningful
+                        experiences and capture many more
+                        moments in the future.
+                    </p>
+
+                    <span class="gallery-end-heart">♡</span>
+
+                    <span class="gallery-signature">
+                        With love, Mira.
+                    </span>
+
+                    <label for="gb-cover" class="gallery-page-button">
+                        CLOSE THE BOOK ×
+                    </label>
+
+                    <span class="gallery-page-number">16</span>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- =================================
+             NEXT AND PREVIOUS CONTROLS
+        ================================== -->
+
+        <div class="gallery-book-controls">
+
+            <div class="gallery-controls gallery-controls1">
+                <label for="gb-cover">← Cover</label>
+                <span>Chapter 01 / 08</span>
+                <label for="gb-page2">Next →</label>
+            </div>
+
+            <div class="gallery-controls gallery-controls2">
+                <label for="gb-page1">← Previous</label>
+                <span>Chapter 02 / 08</span>
+                <label for="gb-page3">Next →</label>
+            </div>
+
+            <div class="gallery-controls gallery-controls3">
+                <label for="gb-page2">← Previous</label>
+                <span>Chapter 03 / 08</span>
+                <label for="gb-page4">Next →</label>
+            </div>
+
+            <div class="gallery-controls gallery-controls4">
+                <label for="gb-page3">← Previous</label>
+                <span>Chapter 04 / 08</span>
+                <label for="gb-page5">Next →</label>
+            </div>
+
+            <div class="gallery-controls gallery-controls5">
+                <label for="gb-page4">← Previous</label>
+                <span>Chapter 05 / 08</span>
+                <label for="gb-page6">Next →</label>
+            </div>
+
+            <div class="gallery-controls gallery-controls6">
+                <label for="gb-page5">← Previous</label>
+                <span>Chapter 06 / 08</span>
+                <label for="gb-page7">Next →</label>
+            </div>
+
+            <div class="gallery-controls gallery-controls7">
+                <label for="gb-page6">← Previous</label>
+                <span>Chapter 07 / 08</span>
+                <label for="gb-page8">Next →</label>
+            </div>
+
+            <div class="gallery-controls gallery-controls8">
+                <label for="gb-page7">← Previous</label>
+                <span>Chapter 08 / 08</span>
+                <label for="gb-cover">Close ×</label>
+            </div>
+
+        </div>
+
+
+        <div class="gallery-close-book">
+
+            <label for="gb-cover">
+                ✦ CLOSE MY MEMORY BOOK ✦
+            </label>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CLOSING -->
+
+<section class="gallery-closing">
+
+    <span class="gallery-label">
+        EVERY MEMORY IS WORTH KEEPING
+    </span>
+
+    <h2>Thank You for Visiting My Gallery</h2>
+
+    <p>
+        These pictures are a small collection of my life,
+        the people around me and the experiences that have
+        shaped who I am today.
+    </p>
+
+    <div class="gallery-decoration">
+        ✦ ♡ ✦
+    </div>
+
+</section>
+
+
+<!-- NEXT CHAPTER -->
+
+<section class="gallery-next-section">
+
+    <span class="gallery-label">
+        THERE IS MORE TO MY STORY
+    </span>
+
+    <h2>Continue My Journey</h2>
+
+    <a href="skills.html" class="gallery-next-book">
+
+        <span>✦</span>
+
+        <small>NEXT CHAPTER</small>
+
+        <strong>My Skills</strong>
+
+        <span>→</span>
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="gallery-footer">
+
+    <p>© 2026 Mira's Personal Website</p>
+
+    <p>Designed and developed by Amirah Syafiqah.</p>
+
+</footer>
+
+</body>
+</html>
